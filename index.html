@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080A10" />
+
+  <!-- SEO -->
+  <title>Pulse Framelabs — Digital Transformation Consulting for SMEs</title>
+  <meta name="description" content="Pulse Framelabs transforms traditional SMEs into digitally optimised, community-driven brands. 1-on-1 deep consulting powered by the Alchemist, Sage, and Magician frameworks." />
+  <meta name="keywords" content="digital transformation consulting, SME growth strategy, brand consulting India, community building, digital ecosystem, Hyderabad business consulting" />
+  <link rel="canonical" href="https://pulseframelabs.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pulseframelabs.com/" />
+  <meta property="og:title" content="Pulse Framelabs — Digital Transformation Consulting" />
+  <meta property="og:description" content="We decode market complexities to unlock exponential growth — transforming traditional SMEs into interconnected, digitally optimised modern brands." />
+  <meta property="og:image" content="https://pulseframelabs.com/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pulse Framelabs — Digital Transformation Consulting" />
+  <meta name="twitter:description" content="1-on-1 deep consulting that transforms traditional SMEs into digital ecosystems with hyper-loyal communities." />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Pulse Framelabs",
+    "url": "https://pulseframelabs.com",
+    "telephone": "+917680047070",
+    "description": "Digital transformation consulting for SMEs. We decode market complexities to unlock exponential growth.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hyderabad",
+      "addressCountry": "IN"
+    },
+    "areaServed": "IN",
+    "serviceType": "Business Consulting"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── TOKENS ──────────────────────────────────────────────── */
+    :root {
+      --bg:         #080A10;
+      --bg-2:       #0D1018;
+      --bg-3:       #111420;
+      --gold:       #C9A84C;
+      --gold-light: #E2C47A;
+      --gold-dim:   rgba(201,168,76,0.15);
+      --gold-line:  rgba(201,168,76,0.3);
+      --white:      #F5F3EE;
+      --muted:      rgba(245,243,238,0.55);
+      --border:     rgba(245,243,238,0.08);
+      --ff-display: 'Cormorant Garamond', Georgia, serif;
+      --ff-body:    'Inter', system-ui, sans-serif;
+      --max:        1140px;
+      --section-gap: 120px;
+    }
+
+    /* ── RESET ───────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: var(--ff-body);
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* ── NAV ─────────────────────────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 24px 40px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: linear-gradient(to bottom, rgba(8,10,16,0.95), transparent);
+      backdrop-filter: blur(8px);
+    }
+    .nav-logo {
+      font-family: var(--ff-display);
+      font-size: 1.25rem;
+      font-weight: 300;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+    .nav-logo span { color: var(--white); }
+    .nav-links {
+      display: flex; gap: 36px; list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-cta {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 10px 22px;
+      border: 1px solid var(--gold-line);
+      color: var(--gold-light);
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-cta:hover { background: var(--gold-dim); }
+
+    /* ── HERO ────────────────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 140px 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(201,168,76,0.07) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 80% 80%, rgba(201,168,76,0.04) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: var(--ff-display);
+      font-size: clamp(2.8rem, 7vw, 6rem);
+      font-weight: 300;
+      line-height: 1.08;
+      max-width: 900px;
+      margin-bottom: 28px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+    .hero-sub {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 52px;
+      line-height: 1.8;
+    }
+    .hero-actions {
+      display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;
+    }
+    .btn-primary {
+      padding: 14px 36px;
+      background: var(--gold);
+      color: var(--bg);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--gold-light); }
+    .btn-ghost {
+      padding: 14px 36px;
+      border: 1px solid var(--gold-line);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    .btn-ghost:hover { background: var(--gold-dim); }
+    .hero-scroll {
+      position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--muted);
+    }
+    .hero-scroll::after {
+      content: '';
+      width: 1px; height: 40px;
+      background: linear-gradient(to bottom, var(--gold-line), transparent);
+    }
+
+    /* ── SECTION WRAPPER ─────────────────────────────────────── */
+    .section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: var(--section-gap) 40px;
+    }
+    .section-eyebrow {
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .section-title {
+      font-family: var(--ff-display);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 300;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    .section-lead {
+      color: var(--muted);
+      max-width: 540px;
+      line-height: 1.8;
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    /* ── METHOD ──────────────────────────────────────────────── */
+    .method-bg { background: var(--bg-2); }
+    .method-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: var(--section-gap) 40px;
+    }
+    .method-header { margin-bottom: 72px; }
+    .phases {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+    }
+    .phase {
+      background: var(--bg-2);
+      padding: 48px 36px;
+      position: relative;
+      transition: background 0.25s;
+    }
+    .phase:hover { background: var(--bg-3); }
+    .phase-num {
+      font-family: var(--ff-display);
+      font-size: 3.5rem;
+      font-weight: 300;
+      color: var(--gold-dim);
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+    .phase-tag {
+      font-size: 0.62rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .phase h3 {
+      font-family: var(--ff-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .phase p { font-size: 0.875rem; color: var(--muted); line-height: 1.8; }
+    .phase-archetype {
+      margin-top: 28px;
+      font-size: 0.62rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-line);
+    }
+
+    /* ── BEFORE/AFTER ────────────────────────────────────────── */
+    .transform-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0;
+      align-items: center;
+    }
+    .transform-card {
+      padding: 48px;
+      background: var(--bg-3);
+    }
+    .transform-card.after { background: var(--bg-2); border: 1px solid var(--gold-line); }
+    .transform-card h3 {
+      font-family: var(--ff-display);
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin-bottom: 28px;
+    }
+    .transform-card.before h3 { color: var(--muted); }
+    .transform-card.after h3 { color: var(--gold-light); }
+    .transform-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+    .transform-list li { font-size: 0.875rem; color: var(--muted); display: flex; gap: 12px; }
+    .transform-list li .icon { flex-shrink: 0; }
+    .transform-card.after .transform-list li { color: var(--white); }
+    .transform-divider {
+      display: flex; flex-direction: column; align-items: center;
+      padding: 0 32px;
+      gap: 12px;
+    }
+    .transform-divider span {
+      font-family: var(--ff-display);
+      font-size: 2rem;
+      color: var(--gold);
+    }
+    .transform-divider::before,
+    .transform-divider::after {
+      content: '';
+      width: 1px;
+      height: 60px;
+      background: var(--gold-line);
+    }
+
+    /* ── WHY US ──────────────────────────────────────────────── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      margin-top: 60px;
+    }
+    .why-card {
+      background: var(--bg);
+      padding: 40px 32px;
+      transition: background 0.2s;
+    }
+    .why-card:hover { background: var(--bg-3); }
+    .why-icon {
+      font-size: 1.4rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .why-card h3 {
+      font-family: var(--ff-display);
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-bottom: 12px;
+    }
+    .why-card p { font-size: 0.85rem; color: var(--muted); line-height: 1.75; }
+
+    /* ── CTA STRIP ───────────────────────────────────────────── */
+    .cta-strip {
+      background: var(--bg-2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .cta-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 80px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .cta-inner h2 {
+      font-family: var(--ff-display);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 300;
+      max-width: 600px;
+      line-height: 1.2;
+    }
+    .cta-inner h2 em { font-style: italic; color: var(--gold-light); }
+
+    /* ── NEWSLETTER ──────────────────────────────────────────── */
+    .newsletter {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 80px 40px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 60px;
+    }
+    .newsletter-copy { max-width: 400px; }
+    .newsletter-copy h2 {
+      font-family: var(--ff-display);
+      font-size: 2rem;
+      font-weight: 300;
+      margin-bottom: 14px;
+    }
+    .newsletter-copy p { font-size: 0.875rem; color: var(--muted); line-height: 1.8; }
+    .newsletter-form {
+      display: flex;
+      gap: 0;
+      flex: 1;
+      max-width: 460px;
+      align-self: center;
+    }
+    .newsletter-form input {
+      flex: 1;
+      background: var(--bg-3);
+      border: 1px solid var(--border);
+      border-right: none;
+      padding: 14px 20px;
+      color: var(--white);
+      font-family: var(--ff-body);
+      font-size: 0.875rem;
+      outline: none;
+    }
+    .newsletter-form input::placeholder { color: var(--muted); }
+    .newsletter-form input:focus { border-color: var(--gold-line); }
+    .newsletter-form button {
+      padding: 14px 28px;
+      background: var(--gold);
+      color: var(--bg);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .newsletter-form button:hover { background: var(--gold-light); }
+
+    /* ── FOOTER ──────────────────────────────────────────────── */
+    footer {
+      border-top: 1px solid var(--border);
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 48px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-logo {
+      font-family: var(--ff-display);
+      font-size: 1.1rem;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+    footer p { font-size: 0.78rem; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold-light); }
+
+    /* ── RESPONSIVE ──────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      nav { padding: 20px 24px; }
+      .nav-links { display: none; }
+      .phases { grid-template-columns: 1fr; }
+      .transform-grid { grid-template-columns: 1fr; }
+      .transform-divider { flex-direction: row; padding: 20px 0; }
+      .transform-divider::before,
+      .transform-divider::after { width: 60px; height: 1px; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .cta-inner { flex-direction: column; }
+      .newsletter { flex-direction: column; }
+      .newsletter-form { max-width: 100%; width: 100%; }
+      footer { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 540px) {
+      :root { --section-gap: 72px; }
+      .why-grid { grid-template-columns: 1fr; }
+      .section { padding: var(--section-gap) 24px; }
+      .method-inner { padding: var(--section-gap) 24px; }
+      .cta-inner { padding: 60px 24px; }
+      .newsletter { padding: 60px 24px; }
+      footer { padding: 40px 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">Pulse<span>Framelabs</span></div>
+    <ul class="nav-links">
+      <li><a href="#method">Method</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="services.html">All Services</a></li>
+    </ul>
+    <a href="tel:+917680047070" class="nav-cta">Book a Call</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <p class="hero-eyebrow">1-on-1 Consulting for SMEs</p>
+    <h1>Your Business is an <em>Ecosystem</em><br>Waiting to be Ignited</h1>
+    <p class="hero-sub">We decode market complexity, surface hidden revenue, and rebuild your brand as a digitally optimised powerhouse with a community that compounds.</p>
+    <div class="hero-actions">
+      <a href="#services" class="btn-primary">Explore Services</a>
+      <a href="#method" class="btn-ghost">See the Method →</a>
+    </div>
+    <div class="hero-scroll">Scroll</div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- METHOD -->
+  <section id="method" class="method-bg">
+    <div class="method-inner">
+      <div class="method-header">
+        <p class="section-eyebrow">Our Signature Framework</p>
+        <h2 class="section-title">The Digital Alchemy Method</h2>
+        <p class="section-lead">A structured three-phase journey that is both deeply analytical and profoundly transformative — the Sage and Magician working in perfect harmony.</p>
+      </div>
+
+      <div class="phases">
+        <div class="phase">
+          <div class="phase-num">I</div>
+          <p class="phase-tag">Phase 1 — The Audit</p>
+          <h3>The Sage Diagnostic</h3>
+          <p>A forensic audit of your current processes, legacy systems, and customer data. We surface the exact blind spots costing you revenue and attention — rendered in undeniable, data-backed clarity.</p>
+          <div class="phase-archetype">◈ Sage Archetype</div>
+        </div>
+        <div class="phase">
+          <div class="phase-num">II</div>
+          <p class="phase-tag">Phase 2 — The Portal</p>
+          <h3>The Architecture Shift</h3>
+          <p>We design and implement your digital model — automating your sales pipeline, migrating to cloud operations, or launching a digital product ecosystem that works while you sleep.</p>
+          <div class="phase-archetype">◉ Magician Archetype</div>
+        </div>
+        <div class="phase">
+          <div class="phase-num">III</div>
+          <p class="phase-tag">Phase 3 — The Spark</p>
+          <h3>The Ecosystem Spark</h3>
+          <p>We build your brand community — turning passive buyers into a hyper-loyal digital ecosystem through private forums, VIP memberships, and interactive events. No more expensive ad dependency.</p>
+          <div class="phase-archetype">◉ Magician Archetype</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATION -->
+  <section class="section" id="transformation">
+    <div style="margin-bottom: 60px;">
+      <p class="section-eyebrow">The Shift</p>
+      <h2 class="section-title">Before &amp; After the Alchemy</h2>
+    </div>
+    <div class="transform-grid">
+      <div class="transform-card before">
+        <h3>Stuck in a Commodity Trap</h3>
+        <ul class="transform-list">
+          <li><span class="icon" style="color:#C0392B">✕</span> Chasing one-off transactions with no retention</li>
+          <li><span class="icon" style="color:#C0392B">✕</span> Bleeding money on paid ads that don't compound</li>
+          <li><span class="icon" style="color:#C0392B">✕</span> Invisible in the digital economy</li>
+          <li><span class="icon" style="color:#C0392B">✕</span> Drowning in manual, legacy workflows</li>
+          <li><span class="icon" style="color:#C0392B">✕</span> No clear data on where revenue is leaking</li>
+        </ul>
+      </div>
+      <div class="transform-divider">
+        <span>→</span>
+      </div>
+      <div class="transform-card after">
+        <h3>A Thriving Digital Ecosystem</h3>
+        <ul class="transform-list">
+          <li><span class="icon" style="color:#C9A84C">✓</span> Automated revenue engine running 24/7</li>
+          <li><span class="icon" style="color:#C9A84C">✓</span> Hyper-loyal community of brand advocates</li>
+          <li><span class="icon" style="color:#C9A84C">✓</span> Digitally optimised, differentiated brand</li>
+          <li><span class="icon" style="color:#C9A84C">✓</span> Scalable systems built for exponential growth</li>
+          <li><span class="icon" style="color:#C9A84C">✓</span> Crystal-clear data dashboard guiding every decision</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="section" id="services">
+    <p class="section-eyebrow">1-on-1 Consulting Packages</p>
+    <h2 class="section-title">Choose Your Transformation</h2>
+    <p class="section-lead" style="margin-bottom: 60px;">No hourly billing. No ambiguity. Outcome-based packages designed for maximum leverage. <a href="services.html" style="color: var(--gold-light); border-bottom: 1px solid var(--gold-line);">View all services →</a></p>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border);">
+
+      <div style="background: var(--bg-3); padding: 48px 40px;">
+        <p style="font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:20px;">Entry Package · 30-Day Engagement</p>
+        <h3 style="font-family:var(--ff-display); font-size:1.8rem; font-weight:400; margin-bottom:16px; line-height:1.2;">Digital Horizon Roadmap</h3>
+        <p style="font-size:0.875rem; color:var(--muted); line-height:1.8; margin-bottom:32px;">A low-friction entry designed to prove value before any long-term commitment. You walk away with a fully customised Digital &amp; Community Blueprint — clarity you can act on immediately.</p>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:12px; margin-bottom:36px;">
+          <li style="font-size:0.85rem; color:var(--muted); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> 2 × 1-on-1 deep diagnostic sessions</li>
+          <li style="font-size:0.85rem; color:var(--muted); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Full audit of bottlenecks &amp; blind spots</li>
+          <li style="font-size:0.85rem; color:var(--muted); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Customised Digital Growth Blueprint</li>
+          <li style="font-size:0.85rem; color:var(--muted); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Hidden revenue stream identification</li>
+          <li style="font-size:0.85rem; color:var(--muted); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Actionable 30-day implementation roadmap</li>
+        </ul>
+        <a href="services.html#roadmap" class="btn-ghost" style="display:inline-block;">Start with the Roadmap</a>
+      </div>
+
+      <div style="background: var(--bg-2); padding: 48px 40px; border: 1px solid var(--gold-line); position:relative;">
+        <div style="position:absolute; top:24px; right:24px; font-size:0.6rem; letter-spacing:0.18em; text-transform:uppercase; background:var(--gold); color:var(--bg); padding:5px 12px;">Most Popular</div>
+        <p style="font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:20px;">Core Offer · 90-Day Engagement</p>
+        <h3 style="font-family:var(--ff-display); font-size:1.8rem; font-weight:400; margin-bottom:16px; line-height:1.2;">Ecosystem Transformation</h3>
+        <p style="font-size:0.875rem; color:var(--muted); line-height:1.8; margin-bottom:32px;">Full hands-on strategic implementation. This is where the real alchemy happens — you get direct access to the alchemist throughout the entire 90-day transformation.</p>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:12px; margin-bottom:36px;">
+          <li style="font-size:0.85rem; color:var(--white); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Bi-weekly 1-on-1 deep strategy sessions</li>
+          <li style="font-size:0.85rem; color:var(--white); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Direct access to your consultant throughout</li>
+          <li style="font-size:0.85rem; color:var(--white); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Step-by-step digital tools deployment</li>
+          <li style="font-size:0.85rem; color:var(--white); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Community infrastructure buildout</li>
+          <li style="font-size:0.85rem; color:var(--white); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Brand presence &amp; digital marketing</li>
+          <li style="font-size:0.85rem; color:var(--white); display:flex; gap:10px;"><span style="color:var(--gold)">◆</span> Revenue growth performance tracking</li>
+        </ul>
+        <a href="services.html#transformation" class="btn-primary" style="display:inline-block;">Begin the Transformation</a>
+      </div>
+    </div>
+    <p style="margin-top:20px; font-size:0.78rem; color:var(--muted); text-align:center;">Pricing unlocked on discovery call · Limited spots per quarter</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- WHY US -->
+  <section class="section" id="why-us">
+    <p class="section-eyebrow">The Alchemist Advantage</p>
+    <h2 class="section-title">Why Pulse Framelabs</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">◈</div>
+        <h3>Data-First Diagnosis</h3>
+        <p>Every recommendation is grounded in your actual numbers. No guesswork — just undeniable, data-backed strategy that points to real leverage.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">◉</div>
+        <h3>Sage × Magician Approach</h3>
+        <p>Deep analytical rigour meets visionary transformation. You get the credibility of a Sage with the market-shifting impact of a Magician.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⬡</div>
+        <h3>Technology &amp; AI as Your Moat</h3>
+        <p>We leverage cutting-edge tech and AI to accelerate time-to-market, reduce operating costs, and build competitive advantages that are genuinely hard to replicate.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">◎</div>
+        <h3>Community as a Growth Engine</h3>
+        <p>We build thriving brand communities that sustain loyalty — turning your audience into a long-term, compounding asset that grows without ad spend.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">◇</div>
+        <h3>No Hourly Billing</h3>
+        <p>Outcome-based packages protect your ROI. You pay for the transformation, not the time on the clock. Skin in the game, every engagement.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">○</div>
+        <h3>Direct Access, Always</h3>
+        <p>You work with the alchemist directly — not a junior analyst. Every insight, every strategy session, every decision made at the principal level.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="cta-strip">
+    <div class="cta-inner">
+      <h2>Ready to stop chasing transactions and start building an <em>ecosystem</em>?</h2>
+      <a href="tel:+917680047070" class="btn-primary" style="white-space:nowrap; flex-shrink:0;">Call +91 76800 47070</a>
+    </div>
+  </div>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter">
+    <div class="newsletter-copy">
+      <h2>Alchemist Insights</h2>
+      <p>Market trends, blind-spot diagnostics, and growth frameworks — delivered to the inbox of serious SME owners.</p>
+    </div>
+    <form class="newsletter-form" onsubmit="return false;">
+      <input type="email" placeholder="your@email.com" aria-label="Email address" />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Pulse Framelabs</div>
+    <p>Transforming traditional SMEs into digital ecosystems.</p>
+    <nav class="footer-links">
+      <a href="services.html">Services</a>
+      <a href="#method">Method</a>
+      <a href="tel:+917680047070">+91 76800 47070</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
